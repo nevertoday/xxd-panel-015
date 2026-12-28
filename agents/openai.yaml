@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-015"
-  short_description: "抽象记忆录：把照片拆解重组成几块几何形、严格三色和一整套编辑微排版"
+  short_description: "纯色几何块·编辑式排版·展览图录：把照片拆解重组成几块几何形、严格三色和一整套编辑微排版"
   default_prompt: "Use $xxd-panel-015 to turn my photo into Abstract Memoir artwork."
 
 policy:

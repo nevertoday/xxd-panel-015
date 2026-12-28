@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 015｜Abstract Memoir: distils a photo into minimal abstract memory on clean ivory: it deconstructs, selects and rebuilds the subject from a few geometric forms that keep its most distinctive proportions, axes, curves, overlaps and negative space, in a strict palette from the photo of one main colour, one dark structural colour and one light neutral with at most a small accent, paired with a complete editorial micro-typography system — a poetic two-to-five-word title and two to four tiny groups of labels, numbers, chapter marks or notes (never a year) in restrained serif and thin editorial type, set along axes, edges and negative space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-015 or asks for minimal abstract geometric posters, art-book abstraction or editorial typography with abstract shapes from a photo.",
-  "short_description": "抽象记忆录：把照片拆解重组成几块几何形、严格三色和一整套编辑微排版",
+  "short_description": "纯色几何块·编辑式排版·展览图录：把照片拆解重组成几块几何形、严格三色和一整套编辑微排版",
   "zh-CN": {
-    "name": "抽象记忆录",
+    "name": "纯色几何块·编辑式排版·展览图录",
+    "old_name": "抽象记忆录",
+    "open": "一半是你拍的照片，另一半拆成大块几何色块。再排上大字和小注记，就像翻开了一本展览图录。",
+    "points": [
+      {
+        "title": "把床单拽成了晨光",
+        "text": "拽床单的小猫那张，猫爪尖捏着那一点，成了右侧放射色块的顶点。褶皱拉成了笔直的几道。旁边大字正催着起床，皱床单就这么换成了晨光。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "字不往楼群里挤",
+        "text": "土楼群那张，圆楼和方楼一层叠一层，都往中间和右边靠，左上角空了出来。衬线大标题就落在这块空地上，一个屋顶也没压着。原来塞得满满的山谷，这么一空就能喘口气了。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "底色固定用象牙色，配色从原图里精简。定1个主色、1个深色和1个浅中性色，需要时补少量强调色。先把面积和深浅拉开，不平均摊色，色块叠着才干净，不发灰。",
+    "trick_prompt": "象牙色底极简几何海报，主体拆成少量叠压纯色块；从原图取一主色、一深色和一浅色；空地排细衬线大字与极小注记。",
+    "when": "轮廓大、色块分得开的照片：客厅、大桥、建筑群，或动作明显的猫。",
     "tagline": "把照片拆开、筛选、重组成几块几何形和一套精致的编辑小字，像艺术书里的一页。",
     "look": "下方是干净的象牙色底，照片按“解构、筛选、提炼、重构”变成极简抽象：只留下最独特的体量比例、轴线、曲线、穿插、遮挡和负空间，用少量几何形重新排，不复刻细节，但一眼能感到和原图的对应。颜色全部从照片里取，精简成一个主色、一个深色结构色、一个浅色或中性色，最多再加一点强调色。文字是一整套编辑微排版：一个两到五个词的诗意标题，加两到四组极小的状态词、编号、章节号、方向词或档案标签，不用年份，沿几何轴线、边缘或负空间纵排、旋转或分栏。",
     "traits": [
