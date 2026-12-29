@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 015｜Abstract Memoir
+# XXD Panel 015｜Geometric Blocks · Editorial Layout · Exhibition Catalogue
 
 **Takes a photo apart and rebuilds it from a few geometric shapes and a refined set of tiny editorial text, like an art-book page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+One half keeps your photo, and the other breaks it down into big geometric colour blocks. With large type and tiny notes arranged in an editorial layout, it feels like opening an exhibition catalogue.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Pulling a bedsheet into morning light"><br><strong>Pulling a bedsheet into morning light</strong><br>In the photo of the kitten pulling the bedsheet, the spot pinched by the tip of its paw becomes the point where the colour blocks on the right fan out. The folds straighten into a few crisp bands. With “Rise and Shine” set beside the kitten, a wrinkled bedsheet turns into morning light.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090123569984679990"><img src="./assets/examples/sample-04.jpg" alt="Keeping the title off the buildings"></a><br><strong>Keeping the title off the buildings</strong><br>In the Fujian tulou photo, the round and square earthen buildings overlap in layers towards the centre and right, leaving the top-left corner empty. The large serif title drops into that open patch without touching a single roof. That bit of empty space lets a tightly packed valley breathe.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep the background ivory and pare the palette down from the original photo. Pick one main colour, one dark colour, and one light neutral, adding a small accent only when needed. Vary how much space each colour covers and how light or dark it is, rather than spreading them evenly. That keeps the overlapping geometric blocks clean instead of muddy and grey.
+
+Copy this line:
+
+> Minimalist geometric poster on an ivory background, with the main subject broken down into a few overlapping solid geometric blocks. Pull 1 main colour, 1 dark colour, and 1 light colour from the original photo. Set large, thin serif type and tiny notes in the open space to create an editorial layout.
+
+**When to use it:** Photos with large shapes and distinct colour blocks: a living room, a bridge, a group of buildings, or a cat in a clear pose.
+
+**Formerly:** Abstract Memoir<br>**Keywords:** Deconstruct and rebuild · Few forms · Colour roles · Ivory whitespace · Art book
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 015 prompt.
 
-- **What it looks like:** On clean ivory, the photo is deconstructed, filtered, distilled and rebuilt as minimal abstraction: only its most distinctive proportions, axes, curves, overlaps and negative space remain, rearranged with a handful of geometric forms that drop the detail but still clearly answer the original. Every colour comes from the photo and is reduced to one main colour, one dark structural colour and one light or neutral tone, with at most a small accent. The text is a full editorial micro-typography system: a poetic title of two to five words plus two to four tiny groups of state words, numbers, chapter marks, directions or archive labels, never a year, set vertically, rotated or in columns along axes, edges and negative space.
-- **Keywords:** Deconstruct and rebuild · Few forms · Colour roles · Ivory whitespace · Art book
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

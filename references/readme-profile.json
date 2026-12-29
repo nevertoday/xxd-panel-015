@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 015｜Abstract Memoir: distils a photo into minimal abstract memory on clean ivory: it deconstructs, selects and rebuilds the subject from a few geometric forms that keep its most distinctive proportions, axes, curves, overlaps and negative space, in a strict palette from the photo of one main colour, one dark structural colour and one light neutral with at most a small accent, paired with a complete editorial micro-typography system — a poetic two-to-five-word title and two to four tiny groups of labels, numbers, chapter marks or notes (never a year) in restrained serif and thin editorial type, set along axes, edges and negative space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-015 or asks for minimal abstract geometric posters, art-book abstraction or editorial typography with abstract shapes from a photo.",
+  "skill_description": "XXD Panel 015｜Geometric Blocks: distils a photo into minimal abstract memory on clean ivory: it deconstructs, selects and rebuilds the subject from a few geometric forms that keep its most distinctive proportions, axes, curves, overlaps and negative space, in a strict palette from the photo of one main colour, one dark structural colour and one light neutral with at most a small accent, paired with a complete editorial micro-typography system — a poetic two-to-five-word title and two to four tiny groups of labels, numbers, chapter marks or notes (never a year) in restrained serif and thin editorial type, set along axes, edges and negative space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-015 or asks for minimal abstract geometric posters, art-book abstraction or editorial typography with abstract shapes from a photo.",
   "short_description": "纯色几何块·编辑式排版·展览图录：把照片拆解重组成几块几何形、严格三色和一整套编辑微排版",
   "zh-CN": {
     "name": "纯色几何块·编辑式排版·展览图录",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Abstract Memoir",
+    "name": "Geometric Blocks · Editorial Layout · Exhibition Catalogue",
+    "old_name": "Abstract Memoir",
+    "open": "One half keeps your photo, and the other breaks it down into big geometric colour blocks. With large type and tiny notes arranged in an editorial layout, it feels like opening an exhibition catalogue.",
+    "points": [
+      {
+        "title": "Pulling a bedsheet into morning light",
+        "text": "In the photo of the kitten pulling the bedsheet, the spot pinched by the tip of its paw becomes the point where the colour blocks on the right fan out. The folds straighten into a few crisp bands. With “Rise and Shine” set beside the kitten, a wrinkled bedsheet turns into morning light.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Keeping the title off the buildings",
+        "text": "In the Fujian tulou photo, the round and square earthen buildings overlap in layers towards the centre and right, leaving the top-left corner empty. The large serif title drops into that open patch without touching a single roof. That bit of empty space lets a tightly packed valley breathe.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "Keep the background ivory and pare the palette down from the original photo. Pick one main colour, one dark colour, and one light neutral, adding a small accent only when needed. Vary how much space each colour covers and how light or dark it is, rather than spreading them evenly. That keeps the overlapping geometric blocks clean instead of muddy and grey.",
+    "trick_prompt": "Minimalist geometric poster on an ivory background, with the main subject broken down into a few overlapping solid geometric blocks. Pull 1 main colour, 1 dark colour, and 1 light colour from the original photo. Set large, thin serif type and tiny notes in the open space to create an editorial layout.",
+    "when": "Photos with large shapes and distinct colour blocks: a living room, a bridge, a group of buildings, or a cat in a clear pose.",
     "tagline": "Takes a photo apart and rebuilds it from a few geometric shapes and a refined set of tiny editorial text, like an art-book page.",
     "look": "On clean ivory, the photo is deconstructed, filtered, distilled and rebuilt as minimal abstraction: only its most distinctive proportions, axes, curves, overlaps and negative space remain, rearranged with a handful of geometric forms that drop the detail but still clearly answer the original. Every colour comes from the photo and is reduced to one main colour, one dark structural colour and one light or neutral tone, with at most a small accent. The text is a full editorial micro-typography system: a poetic title of two to five words plus two to four tiny groups of state words, numbers, chapter marks, directions or archive labels, never a year, set vertically, rotated or in columns along axes, edges and negative space.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "抽象の記憶録",
-    "tagline": "写真を分解して選び、いくつかの幾何形と繊細な編集文字で組み直し、アートブックの一ページのようにします。",
+    "name": "ベタ塗りの幾何学面・エディトリアル組版・展覧会図録",
+    "old_name": "抽象の記憶録",
+    "open": "半分は撮った写真、もう半分はそれをベタ塗りの大きな幾何学面に分解したものです。大きな文字と小さな注記を組むと、展覧会図録を開いたような雰囲気になります。",
+    "points": [
+      {
+        "title": "引っ張ったシーツが朝の光に",
+        "text": "シーツを引っ張る子猫の1枚では、前足の先がつまんだ1点が、右に広がる放射状の色面の頂点になっています。くしゃっとしたしわは、まっすぐな数本の帯に引き伸ばされました。隣の大きな文字「Rise and Shine」が「さあ起きて」とせかしていて、しわの寄ったシーツがそのまま朝の光に変わっています。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "建物に割り込まない見出し",
+        "text": "土楼が並ぶ1枚では、丸い建物と四角い建物が重なり合いながら、中央と右寄りに集まり、左上を空けています。セリフ体の大きな見出しはその空きスペースに収まり、屋根には1つもかかっていません。もともとぎっしり詰まっていた谷間も、こうして余白をつくると、ふっと息がつける画面になります。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "背景は象牙色に固定し、配色は元の写真から絞り込みます。メインカラーを1色、濃い色を1色、淡いニュートラルカラーを1色に決め、必要なときだけアクセントカラーを少し足します。面積と明暗にしっかり差をつけて、均等に配分しないからこそ、色面を重ねてもすっきりと見え、グレーっぽく濁りません。",
+    "trick_prompt": "象牙色の背景のミニマルな幾何学ポスター。被写体を少数の重なり合うベタ塗りの幾何学面に分解。元の写真からメインカラー1色、濃い色1色、淡い色1色を抽出。余白に細いセリフ体の大きな文字と極小の注記を配置。",
+    "when": "輪郭が大きく、色面がはっきり分かれる写真に合います。リビング、大きな橋、建物群、動きがはっきりした猫など。",
+    "tagline": "写真を分解して要素を絞り込み、いくつかの幾何学面に組み直し、端正に組まれたエディトリアル風の小さな注記を添えてアートブックの1ページのように仕上げます。",
     "look": "清潔なアイボリーの地の上で、写真を「分解、選別、抽出、再構成」の順に最小限の抽象へ変えます。残すのは最も独特な量感の比率、軸、曲線、交差、重なり、負の空間だけで、少数の幾何形で並べ直し、細部は写しませんが、元の写真との対応は一目で感じられます。色はすべて写真から取り、主色一つ、暗い構造色一つ、淡い色か中間色一つにしぼり、多くても小さな強調色を加えるだけです。文字は編集的なマイクロタイポグラフィ一式で、二〜五語の詩的なタイトルに、ごく小さな状態語、番号、章番号、方向語、アーカイブ風のラベルを二〜四組添え、年号は使いません。幾何学の軸、縁、負の空間に沿って縦組み、回転、段組みで置きます。",
     "traits": [
       "分解と再構成",
       "少数の形",
-      "色の役割",
-      "アイボリーの余白",
+      "色の役割分担",
+      "象牙色の余白",
       "アートブック"
     ],
     "good": [
@@ -85,13 +119,30 @@
     ]
   },
   "ko": {
-    "name": "추상 회고록",
-    "tagline": "사진을 해체하고 골라 몇 개의 기하 형태와 섬세한 편집 글자로 다시 짜서 아트북의 한 페이지처럼 만듭니다.",
+    "name": "단색 기하 색면 · 편집 타이포그래피 · 전시 도록",
+    "old_name": "추상 회고록",
+    "open": "절반은 직접 찍은 사진, 나머지 절반은 큼직한 단색 기하 색면으로 해체한 그림이에요. 큰 글자와 작은 주석으로 편집 타이포그래피를 더하니 전시 도록 한 페이지를 펼친 것 같아요.",
+    "points": [
+      {
+        "title": "침대 시트가 아침 햇살로",
+        "text": "침대 시트를 잡아당기는 고양이 그림을 보면, 앞발 끝이 쥔 한 점이 오른쪽으로 뻗는 방사형 색면의 꼭짓점이 됐어요. 시트 주름은 곧게 뻗은 직선 몇 줄로 정리됐고요. 옆의 큰 글자 'Rise and Shine'이 아침을 깨우는 순간, 구겨진 침대 시트가 그대로 아침 햇살이 돼요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "건물 틈에 끼지 않는 글자",
+        "text": "토루 군락 그림에서는 둥근 건물과 네모난 건물이 층층이 겹치며 가운데와 오른쪽으로 몰려 있고, 왼쪽 위가 비어 있어요. 세리프 큰 제목 'EARTH & CIRCLE'은 바로 그 빈자리에 앉아 지붕 하나도 가리지 않았어요. 빽빽하게 들어찼던 골짜기에 이렇게 여백을 두니 한결 숨이 트여요.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "배경은 아이보리색으로 고정하고, 색은 원본 사진에서 꼭 필요한 것만 남겨요. 주색 1개, 어두운 색 1개, 밝은 중성색 1개를 정하고, 필요할 때만 강조색을 조금 보태요. 색마다 면적과 명암 차이를 크게 벌려 두고 똑같이 나눠 쓰지 않아야, 단색 기하 색면이 겹쳐도 깔끔하고 회색처럼 탁해지지 않아요.",
+    "trick_prompt": "아이보리색 배경의 미니멀 기하 포스터, 주 피사체를 소수의 겹친 단색 기하 색면으로 해체. 원본 사진에서 주색 1개, 어두운 색 1개, 밝은 색 1개만 추출. 여백에 가느다란 세리프 큰 제목과 아주 작은 주석을 편집 타이포그래피로 배치.",
+    "when": "거실, 큰 다리, 건물군, 동작이 뚜렷한 고양이처럼 윤곽이 크고 색면이 잘 나뉘는 사진에 잘 어울려요.",
+    "tagline": "사진을 해체해 필요한 것만 추린 뒤, 몇 개의 기하 색면으로 재구성하고 작고 정교한 글자로 짠 편집 타이포그래피를 더해 아트북 한 페이지처럼 만듭니다.",
     "look": "깨끗한 아이보리 바탕 위에서 사진을 '해체, 선별, 추출, 재구성'의 순서로 미니멀한 추상으로 바꿉니다. 가장 독특한 부피 비율, 축, 곡선, 교차, 겹침, 음의 공간만 남겨 적은 수의 기하 형태로 다시 배치하며, 세부는 옮기지 않지만 원본과의 대응은 한눈에 느껴집니다. 색은 모두 사진에서 가져와 주색 하나, 어두운 구조색 하나, 밝은 색이나 중성색 하나로 줄이고, 많아야 작은 강조색 하나를 더합니다. 글자는 편집용 마이크로 타이포그래피 한 벌로, 2~5단어의 시적인 제목에 아주 작은 상태어, 번호, 장 표시, 방향어, 아카이브식 라벨을 두세 묶음에서 네 묶음 곁들이고 연도는 쓰지 않습니다. 기하 축, 가장자리, 음의 공간을 따라 세로쓰기, 회전, 단 나누기로 놓습니다.",
     "traits": [
       "해체와 재구성",
-      "적은 형태",
-      "색의 역할",
+      "절제된 형태 수",
+      "색상별 역할",
       "아이보리 여백",
       "아트북"
     ],
@@ -107,12 +158,29 @@
     ]
   },
   "ar": {
-    "name": "مذكرات تجريدية",
-    "tagline": "يفكّك الصورة وينتقي منها ويعيد بناءها من أشكال هندسية قليلة ومنظومة نصية تحريرية دقيقة، كصفحة من كتاب فني.",
+    "name": "كتل هندسية مسطحة · تنسيق تحريري · كتالوج معرض",
+    "old_name": "مذكرات تجريدية",
+    "open": "نصف العمل صورتك كما التقطتها، والنصف الآخر مفكّك إلى كتل هندسية مسطحة كبيرة. ومع تنسيق تحريري يرتّب كلمات بحجم كبير وملاحظات صغيرة، يبدو كأنك فتحت كتالوج معرض.",
+    "points": [
+      {
+        "title": "شدّ الملاءة فصارت نور الصباح",
+        "text": "في صورة القط الصغير الذي يشدّ الملاءة، صار الموضع الذي يمسكه طرف مخلبه نقطة تتفرّع منها كتل لونية شعاعية نحو اليمين. وشُدّت تجاعيد الملاءة فصارت عدة خطوط مستقيمة. وبجانبه عنوان كبير يقول «Rise and Shine»، أي انهض وأشرق، وهكذا حلّ نور الصباح محلّ الملاءة المجعّدة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "عنوان لا يزاحم المباني",
+        "text": "في صورة مجمع المباني الطينية، تتراصّ البيوت الدائرية والمربعة طبقة فوق أخرى نحو الوسط واليمين، فبقيت الزاوية العلوية اليسرى فارغة. واستقرّ العنوان الكبير بخط ذي زوائد في هذه المساحة الفارغة، من دون أن يغطّي أي سقف. وبهذا الفراغ، استطاع الوادي الذي كان مكتظاً عن آخره أن يلتقط أنفاسه.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "اجعل الخلفية عاجية ثابتة، واختزل ألوان الصورة الأصلية في لون رئيسي واحد، ولون داكن واحد، ولون فاتح محايد واحد، مع إضافة قدر قليل من لون إبراز عند الحاجة. وسّع الفارق في نسب المساحات وبين درجات الفاتح والداكن، ولا توزّع الألوان بالتساوي، لتبقى الكتل المتراكبة نظيفة لا تميل إلى الرمادي الباهت.",
+    "trick_prompt": "ملصق هندسي بالغ الاختزال على خلفية عاجية، يُفكَّك فيه الموضوع إلى عدد قليل من الكتل الهندسية المسطحة المتراكبة؛ استخلص من الصورة الأصلية لوناً رئيسياً واحداً، ولوناً داكناً واحداً، ولوناً فاتحاً واحداً؛ رتّب في المساحات الفارغة كلمات بحجم كبير بخط رفيع ذي زوائد، إلى جانب ملاحظات توضيحية بالغة الصغر.",
+    "when": "الصور ذات الخطوط الخارجية الكبيرة والكتل اللونية المنفصلة بوضوح: غرفة معيشة، أو جسر كبير، أو مجمع مبانٍ، أو قط بحركة واضحة.",
+    "tagline": "يفكّك الصورة وينتقي عناصرها، ويعيد تركيبها في كتل هندسية قليلة مع ملاحظات تحريرية صغيرة متقنة، كصفحة من كتاب فني.",
     "look": "على أرضية عاجية نظيفة تمرّ الصورة بمراحل التفكيك والانتقاء والتقطير وإعادة البناء لتصير تجريداً بسيطاً: لا يبقى إلا أكثر نِسبها وكتلها تميّزاً ومحاورها ومنحنياتها وتداخلاتها وفراغها السلبي، مرتّبة من جديد بعدد قليل من الأشكال الهندسية، بلا نقل للتفاصيل لكن مع صلة واضحة بالأصل. تُؤخذ الألوان كلها من الصورة وتُختصر في لون رئيسي ولون داكن للبنية ولون فاتح أو محايد، مع لمسة إبراز صغيرة على الأكثر. النص منظومة طباعية تحريرية كاملة: عنوان شعري من كلمتين إلى خمس، ومعه من مجموعتين إلى أربع مجموعات صغيرة جداً من كلمات الحالة والأرقام وعلامات الفصول والاتجاهات وبطاقات أرشيفية، بلا سنة، مصفوفة عمودياً أو مائلة أو في أعمدة على المحاور والحواف والفراغ.",
     "traits": [
-      "تفكيك وإعادة بناء",
-      "أشكال قليلة",
+      "تفكيك وإعادة تركيب",
+      "كتل قليلة",
       "أدوار الألوان",
       "فراغ عاجي",
       "كتاب فني"
